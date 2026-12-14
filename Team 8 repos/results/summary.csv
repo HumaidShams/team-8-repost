@@ -1,0 +1,5 @@
+model,condition,responses,correctness_recorded,correctness_positive_percent,completeness_recorded,completeness_positive_percent,unsupported_claims_recorded,unsupported_claims_positive_percent,grounding_recorded,grounding_positive_percent,uncertainty_recorded,uncertainty_positive_percent
+MODEL_1,documentation_grounded,3,0,,0,,0,,0,,0,
+MODEL_1,standard,3,0,,0,,0,,0,,0,
+MODEL_2,documentation_grounded,3,0,,0,,0,,0,,0,
+MODEL_2,standard,3,0,,0,,0,,0,,0,

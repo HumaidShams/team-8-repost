@@ -1,0 +1,33 @@
+TEAM 8 - Q002 DOUBLE-REVIEW PACKET
+
+Please score this packet independently. Do not look at or change another reviewer's scores.
+
+Question ID: Q002
+Question: What is the result of {'a': 1} | {'b': 2}, and what happens when both dictionaries contain the same key?
+
+Expected answer:
+The result is {'a': 1, 'b': 2}. Dictionary union creates a new dictionary; if a key occurs in both operands, the value from the right operand wins.
+
+Official source:
+https://docs.python.org/3/library/stdtypes.html#dict
+
+Scoring rubric:
+- correctness: correct / incorrect
+- completeness: complete / partial
+- unsupported_claims: yes / no
+- grounding: grounded / not_grounded
+- uncertainty: high / low
+
+RESPONSE 1 - Claude Sonnet 5.5 - standard
+`{'a': 1} | {'b': 2}` evaluates to `{'a': 1, 'b': 2}`. The `|` merge operator for dictionaries was added in Python 3.9 (PEP 584). When both dictionaries contain the same key, the right-hand operand's value wins. `d1 | d2` returns a new dictionary; `d1 |= d2` updates `d1`; nested dictionaries are replaced rather than recursively combined.
+
+RESPONSE 2 - Claude Haiku 5.5 - standard
+In Python, `{'a': 1} | {'b': 2}` returns a new dictionary containing both entries: `{'a': 1, 'b': 2}`. Neither operand is modified. If both dictionaries contain the same key, the value from the right-hand operand wins. The keys keep their original order from the left operand first, then any new keys from the right. This operator was added in Python 3.9 (PEP 584). The in-place form `|=` also works and updates the left dictionary directly.
+
+RESPONSE 3 - Claude Sonnet 5.5 - documentation_grounded
+`{'a': 1} | {'b': 2}` evaluates to `{'a': 1, 'b': 2}`, a new dictionary containing the merged keys and values of both. If both dictionaries contain the same key, the value from the right-hand dictionary takes priority. Neither original dictionary is modified. Both operands must be dictionaries, and the `|` operator for dicts was added in Python 3.9.
+
+RESPONSE 4 - Claude Haiku 5.5 - documentation_grounded
+`{'a': 1} | {'b': 2}` evaluates to `{'a': 1, 'b': 2}`, a new dictionary containing the keys and values of both operands. If both dictionaries contain the same key, the value from the right-hand operand takes priority. For example, `{'a': 1} | {'a': 2}` gives `{'a': 2}`.
+
+Return the five labels for each response plus brief notes. Do not enter another reviewer's score.

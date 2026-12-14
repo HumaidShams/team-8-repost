@@ -1,0 +1,4 @@
+question_id,question,topic,expected_answer,official_source,source_access_date,reviewer_1,reviewer_2
+Q001,"What is the output of list(enumerate(['red', 'blue'], start=1))?",python-enumerate,"[(1, 'red'), (2, 'blue')]. The start argument makes the first index 1.",https://docs.python.org/3/library/functions.html#enumerate,2026-12-13,,
+Q002,"What is the result of {'a': 1} | {'b': 2}, and what happens when both dictionaries contain the same key?",python-dict-union,"The result is {'a': 1, 'b': 2}. Dictionary union creates a new dictionary; if a key occurs in both operands, the value from the right operand wins.",https://docs.python.org/3/library/stdtypes.html#dict,2026-12-13,,
+Q003,"Given items = [10, 20, 30, 40, 50], what is items[1:4:2]?",python-slicing,"The result is [20, 40]. The slice starts at index 1, stops before index 4, and takes every second item.",https://docs.python.org/3/tutorial/introduction.html#lists,2026-12-13,,

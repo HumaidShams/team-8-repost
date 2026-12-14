@@ -1,0 +1,5 @@
+model,condition,responses,answer_key_matches,answer_key_match_percent
+Claude Sonnet,standard,3,3,100.0
+Claude Sonnet,documentation_grounded,3,3,100.0
+Claude Haiku,standard,3,3,100.0
+Claude Haiku,documentation_grounded,3,3,100.0
